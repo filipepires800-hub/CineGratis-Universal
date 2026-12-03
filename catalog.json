@@ -1,0 +1,24 @@
+{
+  "catalogVersion": 1,
+  "notice": "Catálogo de demonstração. Só inclua obras com licença ou autorização de streaming.",
+  "movies": [
+    {
+      "id": "bbb-2008",
+      "title": "Big Buck Bunny",
+      "year": 2008,
+      "genres": ["Animação", "Comédia"],
+      "description": "Curta de animação disponibilizado sob licença Creative Commons Attribution 3.0.",
+      "streamUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4",
+      "license": "Creative Commons Attribution 3.0 — confira os créditos e condições da obra antes de redistribuir."
+    },
+    {
+      "id": "sintel-2010",
+      "title": "Sintel",
+      "year": 2010,
+      "genres": ["Fantasia", "Animação", "Aventura"],
+      "description": "Curta-metragem de animação do projeto Blender, disponibilizado sob licença Creative Commons.",
+      "streamUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/Sintel.mp4",
+      "license": "Creative Commons Attribution 3.0 — confira os créditos e condições da obra antes de redistribuir."
+    }
+  ]
+}
